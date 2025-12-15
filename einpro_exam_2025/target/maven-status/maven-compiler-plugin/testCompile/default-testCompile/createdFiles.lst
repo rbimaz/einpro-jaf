@@ -1,0 +1,16 @@
+reflectiveService/Strictness.class
+reflectiveService/ClassService$1.class
+testing/NiceAppendable.class
+reflectiveService/Assertions.class
+testing/Status.class
+testing/UniGraderTestResultExtension$1.class
+reflectiveService/annotations/RequiresConstructor.class
+reflectiveService/errors/ClassNotPresentException.class
+reflectiveService/AnnotationService.class
+ExamUnitTest.class
+reflectiveService/annotations/RequiresMethod.class
+reflectiveService/MethodService.class
+testing/UniGraderTestResultExtension.class
+testing/TestCase.class
+reflectiveService/annotations/RequiresMethods.class
+reflectiveService/ClassService.class

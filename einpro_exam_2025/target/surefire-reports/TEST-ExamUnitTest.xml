@@ -1,0 +1,480 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="ExamUnitTest" time="0.235" tests="60" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/raymond/Nextcloud/nextcloud-2023/Vorlesungen/JaF/jaf_exam_2025/target/test-classes:/Users/raymond/Nextcloud/nextcloud-2023/Vorlesungen/JaF/jaf_exam_2025/target/classes:/Users/raymond/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.9.1/junit-jupiter-api-5.9.1.jar:/Users/raymond/.m2/repository/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/Users/raymond/.m2/repository/org/junit/platform/junit-platform-commons/1.9.1/junit-platform-commons-1.9.1.jar:/Users/raymond/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/raymond/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.9.1/junit-jupiter-engine-5.9.1.jar:/Users/raymond/.m2/repository/org/junit/platform/junit-platform-engine/1.9.1/junit-platform-engine-1.9.1.jar:/Users/raymond/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/raymond/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.14.2/jackson-core-2.14.2.jar:/Users/raymond/.m2/repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.14.2/jackson-module-parameter-names-2.14.2.jar:/Users/raymond/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.14.2/jackson-databind-2.14.2.jar:/Users/raymond/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.14.2/jackson-datatype-jsr310-2.14.2.jar:/Users/raymond/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.14.2/jackson-annotations-2.14.2.jar:/Users/raymond/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.14.2/jackson-datatype-jdk8-2.14.2.jar:/Users/raymond/.m2/repository/org/slf4j/slf4j-simple/2.0.6/slf4j-simple-2.0.6.jar:/Users/raymond/.m2/repository/org/slf4j/slf4j-api/2.0.6/slf4j-api-2.0.6.jar:"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Europe/Berlin"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="DE"/>
+    <property name="sun.boot.library.path" value="/Users/raymond/Library/Java/JavaVirtualMachines/temurin-21.0.3/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/raymond/Nextcloud/nextcloud-2023/Vorlesungen/JaF/jaf_exam_2025/target/surefire/surefirebooter-20251031174227195_3.jar /Users/raymond/Nextcloud/nextcloud-2023/Vorlesungen/JaF/jaf_exam_2025/target/surefire 2025-10-31T17-42-27_151-jvmRun1 surefire-20251031174227195_1tmp surefire_0-20251031174227195_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/raymond/Nextcloud/nextcloud-2023/Vorlesungen/JaF/jaf_exam_2025/target/test-classes:/Users/raymond/Nextcloud/nextcloud-2023/Vorlesungen/JaF/jaf_exam_2025/target/classes:/Users/raymond/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.9.1/junit-jupiter-api-5.9.1.jar:/Users/raymond/.m2/repository/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/Users/raymond/.m2/repository/org/junit/platform/junit-platform-commons/1.9.1/junit-platform-commons-1.9.1.jar:/Users/raymond/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/raymond/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.9.1/junit-jupiter-engine-5.9.1.jar:/Users/raymond/.m2/repository/org/junit/platform/junit-platform-engine/1.9.1/junit-platform-engine-1.9.1.jar:/Users/raymond/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/raymond/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.14.2/jackson-core-2.14.2.jar:/Users/raymond/.m2/repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.14.2/jackson-module-parameter-names-2.14.2.jar:/Users/raymond/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.14.2/jackson-databind-2.14.2.jar:/Users/raymond/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.14.2/jackson-datatype-jsr310-2.14.2.jar:/Users/raymond/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.14.2/jackson-annotations-2.14.2.jar:/Users/raymond/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.14.2/jackson-datatype-jdk8-2.14.2.jar:/Users/raymond/.m2/repository/org/slf4j/slf4j-simple/2.0.6/slf4j-simple-2.0.6.jar:/Users/raymond/.m2/repository/org/slf4j/slf4j-api/2.0.6/slf4j-api-2.0.6.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/raymond"/>
+    <property name="user.language" value="de"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-04-16"/>
+    <property name="java.home" value="/Users/raymond/Library/Java/JavaVirtualMachines/temurin-21.0.3/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/raymond/Nextcloud/nextcloud-2023/Vorlesungen/JaF/jaf_exam_2025"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/raymond/Nextcloud/nextcloud-2023/Vorlesungen/JaF/jaf_exam_2025/target/surefire/surefirebooter-20251031174227195_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.3+9-LTS"/>
+    <property name="user.name" value="raymond"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="15.3.1"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-21.0.3+9"/>
+    <property name="localRepository" value="/Users/raymond/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/mp/cnykyqfn5jzb3ydw6vp3__0w0000gn/T/"/>
+    <property name="idea.version" value="2024.2.0.2"/>
+    <property name="java.version" value="21.0.3"/>
+    <property name="user.dir" value="/Users/raymond/Nextcloud/nextcloud-2023/Vorlesungen/JaF/jaf_exam_2025"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/raymond/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="21.0.3+9-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="testCountWordsWithLeadingAndTrailingSpaces" classname="ExamUnitTest" time="0.016">
+    <system-out><![CDATA[displayName =testCountWordsWithLeadingAndTrailingSpaces()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountWordsWithLeadingAndTrailingSpaces()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountWordsWithLeadingAndTrailingSpaces(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountWordsWithMixedSpacing" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testCountWordsWithMixedSpacing()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountWordsWithMixedSpacing()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountWordsWithMixedSpacing(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountVowelsWithSpecialCharacters" classname="ExamUnitTest" time="0.003">
+    <system-out><![CDATA[displayName =testCountVowelsWithSpecialCharacters()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountVowelsWithSpecialCharacters()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountVowelsWithSpecialCharacters(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testFilterEvenNumbersWithEmptyList" classname="ExamUnitTest" time="0.002">
+    <system-out><![CDATA[displayName =testFilterEvenNumbersWithEmptyList()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testFilterEvenNumbersWithEmptyList()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testFilterEvenNumbersWithEmptyList(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountWordsWithMultipleWordsAndSpaces" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testCountWordsWithMultipleWordsAndSpaces()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountWordsWithMultipleWordsAndSpaces()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountWordsWithMultipleWordsAndSpaces(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testWithdrawZero" classname="ExamUnitTest" time="0.002">
+    <system-out><![CDATA[displayName =testWithdrawZero()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testWithdrawZero()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testWithdrawZero(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCalculateSumWithLargeArray" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testCalculateSumWithLargeArray()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCalculateSumWithLargeArray()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCalculateSumWithLargeArray(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCalculateSumWithSingleElement" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testCalculateSumWithSingleElement()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCalculateSumWithSingleElement()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCalculateSumWithSingleElement(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testFilterEvenNumbersOrderPreserved" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testFilterEvenNumbersOrderPreserved()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testFilterEvenNumbersOrderPreserved()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testFilterEvenNumbersOrderPreserved(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCalculateSumWithMixedNumbers" classname="ExamUnitTest" time="0.0">
+    <system-out><![CDATA[displayName =testCalculateSumWithMixedNumbers()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCalculateSumWithMixedNumbers()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCalculateSumWithMixedNumbers(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCalculateSumWithPositiveNumbers" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testCalculateSumWithPositiveNumbers()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCalculateSumWithPositiveNumbers()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCalculateSumWithPositiveNumbers(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testWithdrawSmallAmount" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testWithdrawSmallAmount()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testWithdrawSmallAmount()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testWithdrawSmallAmount(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCalculateSumWithNegativeNumbers" classname="ExamUnitTest" time="0.0">
+    <system-out><![CDATA[displayName =testCalculateSumWithNegativeNumbers()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCalculateSumWithNegativeNumbers()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCalculateSumWithNegativeNumbers(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountVowelsWithNumbers" classname="ExamUnitTest" time="0.0">
+    <system-out><![CDATA[displayName =testCountVowelsWithNumbers()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountVowelsWithNumbers()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountVowelsWithNumbers(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountVowelsWithEmptyString" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testCountVowelsWithEmptyString()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountVowelsWithEmptyString()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountVowelsWithEmptyString(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCalculateSumWithZero" classname="ExamUnitTest" time="0.0">
+    <system-out><![CDATA[displayName =testCalculateSumWithZero()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCalculateSumWithZero()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCalculateSumWithZero(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testWithdrawInsufficientBalance" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testWithdrawInsufficientBalance()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testWithdrawInsufficientBalance()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testWithdrawInsufficientBalance(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountVowelsWithSingleConsonant" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testCountVowelsWithSingleConsonant()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountVowelsWithSingleConsonant()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountVowelsWithSingleConsonant(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountWordsWithTab" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testCountWordsWithTab()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountWordsWithTab()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountWordsWithTab(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountWordsWithLeadingSpaces" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testCountWordsWithLeadingSpaces()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountWordsWithLeadingSpaces()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountWordsWithLeadingSpaces(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountWordsWithEmptyString" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testCountWordsWithEmptyString()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountWordsWithEmptyString()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountWordsWithEmptyString(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountWordsWithSpecialCharacters" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testCountWordsWithSpecialCharacters()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountWordsWithSpecialCharacters()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountWordsWithSpecialCharacters(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCalculateSumWithEmptyArray" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testCalculateSumWithEmptyArray()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCalculateSumWithEmptyArray()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCalculateSumWithEmptyArray(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountVowelsWithNull" classname="ExamUnitTest" time="0.003">
+    <system-out><![CDATA[displayName =testCountVowelsWithNull()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountVowelsWithNull()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountVowelsWithNull(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testInitialBalance" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testInitialBalance()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testInitialBalance()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testInitialBalance(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCalculateSumWithMixedIncludingZero" classname="ExamUnitTest" time="0.0">
+    <system-out><![CDATA[displayName =testCalculateSumWithMixedIncludingZero()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCalculateSumWithMixedIncludingZero()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCalculateSumWithMixedIncludingZero(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountWordsWithTrailingSpaces" classname="ExamUnitTest" time="0.0">
+    <system-out><![CDATA[displayName =testCountWordsWithTrailingSpaces()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountWordsWithTrailingSpaces()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountWordsWithTrailingSpaces(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testFilterEvenNumbersWithMixedNumbers" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testFilterEvenNumbersWithMixedNumbers()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testFilterEvenNumbersWithMixedNumbers()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testFilterEvenNumbersWithMixedNumbers(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCalculateSumWithNullArray" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testCalculateSumWithNullArray()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCalculateSumWithNullArray()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCalculateSumWithNullArray(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testFilterEvenNumbersWithNull" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testFilterEvenNumbersWithNull()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testFilterEvenNumbersWithNull()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testFilterEvenNumbersWithNull(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testFilterEvenNumbersWithZero" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testFilterEvenNumbersWithZero()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testFilterEvenNumbersWithZero()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testFilterEvenNumbersWithZero(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountWordsWithOnlySpaces" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testCountWordsWithOnlySpaces()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountWordsWithOnlySpaces()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountWordsWithOnlySpaces(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testFilterEvenNumbersWithOnlyEvenNumbers" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testFilterEvenNumbersWithOnlyEvenNumbers()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testFilterEvenNumbersWithOnlyEvenNumbers()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testFilterEvenNumbersWithOnlyEvenNumbers(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountVowelsWithNoVowels" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testCountVowelsWithNoVowels()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountVowelsWithNoVowels()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountVowelsWithNoVowels(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountVowelsWithAllLowercase" classname="ExamUnitTest" time="0.0">
+    <system-out><![CDATA[displayName =testCountVowelsWithAllLowercase()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountVowelsWithAllLowercase()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountVowelsWithAllLowercase(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountVowelsWithSingleVowel" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testCountVowelsWithSingleVowel()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountVowelsWithSingleVowel()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountVowelsWithSingleVowel(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountWordsWithNull" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testCountWordsWithNull()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountWordsWithNull()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountWordsWithNull(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountVowelsWithSentence" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testCountVowelsWithSentence()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountVowelsWithSentence()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountVowelsWithSentence(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testSuccessfulWithdrawal" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testSuccessfulWithdrawal()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testSuccessfulWithdrawal()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testSuccessfulWithdrawal(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountWordsWithSingleWord" classname="ExamUnitTest" time="0.0">
+    <system-out><![CDATA[displayName =testCountWordsWithSingleWord()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountWordsWithSingleWord()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountWordsWithSingleWord(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testMultipleWithdrawals" classname="ExamUnitTest" time="0.0">
+    <system-out><![CDATA[displayName =testMultipleWithdrawals()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testMultipleWithdrawals()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testMultipleWithdrawals(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testFilterEvenNumbersDoesNotModifyOriginal" classname="ExamUnitTest" time="0.0">
+    <system-out><![CDATA[displayName =testFilterEvenNumbersDoesNotModifyOriginal()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testFilterEvenNumbersDoesNotModifyOriginal()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testFilterEvenNumbersDoesNotModifyOriginal(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountVowelsWithMixedCase" classname="ExamUnitTest" time="0.0">
+    <system-out><![CDATA[displayName =testCountVowelsWithMixedCase()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountVowelsWithMixedCase()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountVowelsWithMixedCase(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testWithdrawAmountExceedsMaximum" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testWithdrawAmountExceedsMaximum()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testWithdrawAmountExceedsMaximum()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testWithdrawAmountExceedsMaximum(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testWithdrawExactBalance" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testWithdrawExactBalance()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testWithdrawExactBalance()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testWithdrawExactBalance(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testWithdrawJustAboveMaximum" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testWithdrawJustAboveMaximum()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testWithdrawJustAboveMaximum()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testWithdrawJustAboveMaximum(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testPriorityMaximumOverInsufficientBalance" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testPriorityMaximumOverInsufficientBalance()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testPriorityMaximumOverInsufficientBalance()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testPriorityMaximumOverInsufficientBalance(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountVowelsWithAllUppercase" classname="ExamUnitTest" time="0.0">
+    <system-out><![CDATA[displayName =testCountVowelsWithAllUppercase()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountVowelsWithAllUppercase()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountVowelsWithAllUppercase(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountWordsWithNumbers" classname="ExamUnitTest" time="0.0">
+    <system-out><![CDATA[displayName =testCountWordsWithNumbers()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountWordsWithNumbers()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountWordsWithNumbers(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testWithdrawNegativeAmount" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testWithdrawNegativeAmount()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testWithdrawNegativeAmount()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testWithdrawNegativeAmount(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountWordsWithMultipleSpaces" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testCountWordsWithMultipleSpaces()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountWordsWithMultipleSpaces()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountWordsWithMultipleSpaces(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testWithdrawMaximumAllowed" classname="ExamUnitTest" time="0.0">
+    <system-out><![CDATA[displayName =testWithdrawMaximumAllowed()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testWithdrawMaximumAllowed()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testWithdrawMaximumAllowed(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testFilterEvenNumbersWithOnlyOddNumbers" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testFilterEvenNumbersWithOnlyOddNumbers()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testFilterEvenNumbersWithOnlyOddNumbers()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testFilterEvenNumbersWithOnlyOddNumbers(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountWordsWithSingleCharacter" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testCountWordsWithSingleCharacter()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountWordsWithSingleCharacter()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountWordsWithSingleCharacter(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountVowelsWithMixedCharacters" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testCountVowelsWithMixedCharacters()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountVowelsWithMixedCharacters()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountVowelsWithMixedCharacters(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountVowelsWithOnlyVowels" classname="ExamUnitTest" time="0.0">
+    <system-out><![CDATA[displayName =testCountVowelsWithOnlyVowels()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountVowelsWithOnlyVowels()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountVowelsWithOnlyVowels(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testPriorityNegativeOverMaximum" classname="ExamUnitTest" time="0.0">
+    <system-out><![CDATA[displayName =testPriorityNegativeOverMaximum()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testPriorityNegativeOverMaximum()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testPriorityNegativeOverMaximum(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testWithdrawJustBelowMaximum" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testWithdrawJustBelowMaximum()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testWithdrawJustBelowMaximum()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testWithdrawJustBelowMaximum(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testCountWordsWithTwoWords" classname="ExamUnitTest" time="0.001">
+    <system-out><![CDATA[displayName =testCountWordsWithTwoWords()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testCountWordsWithTwoWords()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testCountWordsWithTwoWords(): 
+]]></system-err>
+  </testcase>
+  <testcase name="testFilterEvenNumbersWithNegativeNumbers" classname="ExamUnitTest" time="0.0">
+    <system-out><![CDATA[displayName =testFilterEvenNumbersWithNegativeNumbers()
+Id =[engine:junit-jupiter]/[class:ExamUnitTest]/[method:testFilterEvenNumbersWithNegativeNumbers()]
+]]></system-out>
+    <system-err><![CDATA[[main] INFO testing.UniGraderTestResultExtension - Test Successful for test testFilterEvenNumbersWithNegativeNumbers(): 
+]]></system-err>
+  </testcase>
+</testsuite>

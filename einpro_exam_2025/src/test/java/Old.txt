@@ -1,0 +1,200 @@
+import java.lang.reflect.Method;
+import java.lang.reflect.Modifier;
+import java.util.concurrent.TimeUnit;
+
+import com.sun.tools.javac.Main;
+import org.junit.jupiter.api.DisplayName;
+import org.junit.jupiter.api.MethodOrderer;
+import org.junit.jupiter.api.Order;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.TestMethodOrder;
+import org.junit.jupiter.api.Timeout;
+import org.junit.jupiter.api.Timeout.ThreadMode;
+import org.junit.jupiter.api.extension.ExtendWith;
+import org.opentest4j.AssertionFailedError;
+
+import testing.UniGraderTestResultExtension;
+
+import static org.junit.jupiter.api.Assertions.*;
+
+@TestMethodOrder(MethodOrderer.OrderAnnotation.class)
+@ExtendWith(UniGraderTestResultExtension.class)
+class ExamUnitTest {
+    private static final int DEFAULT_TIMEOUT = 30;
+
+    //private static final String CLASS_TEMPLATE ="de.dhbw.assignments.exam.impl.%s";
+    //private static final String CLASS_TEMPLATE = "de.dhbw.assignments.exam.solution.%s";
+    private static final String CLASS_TEMPLATE = "%s";
+
+    @Test
+    @DisplayName("Task1.MergeArrays")
+    @Order(101)
+    void testTask1_MergeArrays() {
+        assertArrayEquals(null, invoke_ExamTask1(null,null));
+        assertArrayEquals(new int[]{1,2,3}, invoke_ExamTask1(new int[]{1,2}, new int[]{3}));
+        assertArrayEquals(new int[]{1,2}, invoke_ExamTask1(new int[]{1,2}, null));
+        assertArrayEquals(new int[]{3}, invoke_ExamTask1(null, new int[]{3}));
+        assertArrayEquals(new int[]{}, invoke_ExamTask1(new int[]{}, new int[]{}));
+        assertArrayEquals(new int[]{1,2,3,3,4,5}, invoke_ExamTask1(new int[]{1,2,3}, new int[]{3,4,5}));
+    }
+
+    @Test
+    @DisplayName("Task2.RemoveDuplicates")
+    @Order(201)
+    void testTask2_RemoveDuplicates() {
+        assertEquals(0, invoke_ExamTask2(null).length);
+        assertArrayEquals(new int[]{1,2,3}, invoke_ExamTask2(new int[]{1,2,2,3,1}));
+        assertArrayEquals(new int[]{}, invoke_ExamTask2(new int[]{}));
+        assertArrayEquals(new int[]{1,2,3,4,5}, invoke_ExamTask2(new int[]{1,2,3,4,5}));
+        assertArrayEquals(new int[]{1}, invoke_ExamTask2(new int[]{1,1,1,1,1}));
+    }
+
+    @Test
+    @DisplayName("Task3.FilterEvenNumbers")
+    @Order(301)
+    void testTask3_FilterEvenNumbers() {
+        assertArrayEquals(new int[]{}, invoke_ExamTask3(null));
+        assertArrayEquals(new int[]{2,4}, invoke_ExamTask3(new int[]{1,2,3,4,5}));
+        assertArrayEquals(new int[]{}, invoke_ExamTask3(new int[]{}));
+        assertArrayEquals(new int[]{2,4,6,8,10}, invoke_ExamTask3(new int[]{1,2,3,4,5,6,7,8,9,10}));
+        assertArrayEquals(new int[]{}, invoke_ExamTask3(new int[]{1,3,5,7,9}));
+
+    }
+
+    @Test
+    @DisplayName("Task4.RotateArray")
+    @Order(401)
+    void testTask4_ReverseArray() {
+        assertArrayEquals(new int[]{}, invoke_ExamTask4(null,3));
+        assertArrayEquals(new int[]{}, invoke_ExamTask4(new int[]{},3));
+        assertArrayEquals(new int[]{4,1,2,3}, invoke_ExamTask4(new int[]{1,2,3,4},1));
+        assertArrayEquals(new int[]{2,3,4,1}, invoke_ExamTask4(new int[]{1,2,3,4},-1));
+        assertArrayEquals(new int[]{1,2,3,4}, invoke_ExamTask4(new int[]{1,2,3,4},4));
+        assertArrayEquals(new int[]{4,1,2,3}, invoke_ExamTask4(new int[]{1,2,3,4},5));
+        assertArrayEquals(new int[]{3,4,1,2}, invoke_ExamTask4(new int[]{1,2,3,4},-6));
+
+    }
+
+    @Test
+    @DisplayName("Task5.ChunkArray")
+    @Order(501)
+    void testTask5_ChunkArray() {
+        assertArrayEquals(new int[][]{}, invoke_ExamTask5(null,3));
+        assertArrayEquals(new int[][]{}, invoke_ExamTask5(new int[]{},3));
+        assertArrayEquals(new int[][]{{1,2},{3,4},{5}}, invoke_ExamTask5(new int[]{1,2,3,4,5},2));
+        assertArrayEquals(new int[][]{{1,2,3,4,5}}, invoke_ExamTask5(new int[]{1,2,3,4,5},10));
+        assertArrayEquals(new int[][]{{1},{2},{3},{4},{5}}, invoke_ExamTask5(new int[]{1,2,3,4,5},1));
+        assertArrayEquals(new int[][]{{1,2,3},{4,5,6},{7,8,9},{10}}, invoke_ExamTask5(new int[]{1,2,3,4,5,6,7,8,9,10},3));
+
+    }
+
+    private static int[] invoke_ExamTask1(int[] arr, int[] arr2) {
+        Class<?> l_examClass = findClass(String.format(CLASS_TEMPLATE, "ExamTask1"));
+        Method l_method = findMethod(l_examClass, true, "MergeArrays", int[].class, int[].class);
+        return invokeStaticMethod(l_method, int[].class, arr, arr2);
+    }
+
+    private static int[] invoke_ExamTask2(int[] arr) {
+        Class<?> l_examClass = findClass(String.format(CLASS_TEMPLATE, "ExamTask2"));
+        Method l_method = findMethod(l_examClass, true, "RemoveDuplicates", int[].class);
+        return invokeStaticMethod(l_method, int[].class, (Object) arr);
+    }
+
+    private static int[] invoke_ExamTask3(int[] p_arr) {
+        Class<?> l_examClass = findClass(String.format(CLASS_TEMPLATE, "ExamTask3"));
+        Method l_method = findMethod(l_examClass, true, "FilterEvenNumbers", int[].class);
+        return invokeStaticMethod(l_method, int[].class, (Object) p_arr);
+    }
+
+    private static int[] invoke_ExamTask4(int[] n, int k) {
+        Class<?> l_examClass = findClass(String.format(CLASS_TEMPLATE, "ExamTask4"));
+        Method l_method = findMethod(l_examClass, true, "RotateArray", int[].class, int.class);
+        return invokeStaticMethod(l_method, int[].class, (Object) n, k);
+    }
+
+    private static int[][] invoke_ExamTask5(int[] p_number, int n) {
+        Class<?> l_examClass = findClass(String.format(CLASS_TEMPLATE, "ExamTask5"));
+        Method l_method = findMethod(l_examClass, true, "ChunkArray", int[].class, int.class);
+        return invokeStaticMethod(l_method, int[][].class, p_number, n);
+    }
+
+    private static void handleThrowable(final Throwable p_th) {
+        Throwable th = p_th;
+
+        if (th instanceof Error) {
+            throw (Error) th;
+        }
+
+        while (th.getCause() != null) {
+            th = th.getCause();
+        }
+
+        if (th instanceof Error) {
+            throw (Error) th;
+        }
+
+        fail(p_th.getMessage(), p_th);
+    }
+
+    private static final Class<?> findClass(final String p_className) {
+        try {
+            return Class.forName(p_className);
+        } catch (ClassNotFoundException ex) {
+            // handleThrowable( ex );
+            throw new Error(ex);
+        } catch (Throwable th) {
+            handleThrowable(th);
+        }
+
+        return null;
+    }
+
+    private static final <T> Method findMethod(final Class<T> p_class, final boolean p_isStatic,
+                                               final String p_methodeName, final Class<?>... p_parameterList) {
+        try {
+            Method l_method = p_class.getMethod(p_methodeName, p_parameterList);
+
+            if (p_isStatic && !Modifier.isStatic(l_method.getModifiers())) {
+                throw new NoSuchMethodException(l_method + " should be static!");
+            }
+
+            return l_method;
+        } catch (NoSuchMethodException ex) {
+            throw new Error(ex);
+        } catch (Throwable th) {
+            handleThrowable(th);
+        }
+        return null;
+    }
+
+    @SuppressWarnings("unchecked")
+    private static <T> T invokeStaticMethod(final Method p_method, final Class<T> p_returnType, final Object... args) {
+        try {
+            return (T) p_method.invoke(null, args);
+        } catch (ClassCastException ex) {
+            throw new Error(ex);
+        } catch (Throwable th) {
+            th.printStackTrace();
+            handleThrowable(th);
+
+        }
+
+        return null;
+    }
+
+    @SuppressWarnings("unchecked")
+    private static <T> T invokeNonStaticMethod(final Object p_instance, final Method p_method,
+                                               final Class<T> p_returnType, final Object... args) {
+        try {
+            return (T) p_method.invoke(p_instance, args);
+        } catch (ClassCastException ex) {
+            throw new Error(ex);
+        } catch (Throwable th) {
+            th.printStackTrace();
+            handleThrowable(th);
+        }
+
+        return null;
+    }
+
+}
